@@ -1,6 +1,6 @@
 
 <!-- ======================================= -->
-<!--       AAKASH ALI - GITHUB PROFILE       -->
+<!--       AAKASH ALI - GITHUB PROFILE     -->
 <!-- ======================================= -->
 
 <div align="center">
